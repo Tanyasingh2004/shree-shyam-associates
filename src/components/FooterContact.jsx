@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import {
   Phone,
-  Globe,
   Clock,
   MapPin,
   Instagram,
@@ -238,23 +237,6 @@ export default function FooterContact({ preferredInterest, onVisitSubmitted }) {
                   <div>
                     <span className="block text-xs text-white/70">Phone &amp; WhatsApp</span>
                     <span className="text-base font-bold text-white">+91 99532 61272</span>
-                  </div>
-                </a>
-
-                <a
-                  href="https://www.shreeshyam-associates.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3.5 rounded-xl border border-white/15 bg-white/5 p-3.5 transition-colors hover:bg-white/10"
-                >
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#C8A24A]">
-                    <Globe className="h-5 w-5" aria-hidden="true" />
-                  </span>
-                  <div>
-                    <span className="block text-xs text-white/70">Official Website</span>
-                    <span className="text-base font-semibold text-white">
-                      www.shreeshyam-associates.com
-                    </span>
                   </div>
                 </a>
 
