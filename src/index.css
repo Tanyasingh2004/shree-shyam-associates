@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", Inter, system-ui, -apple-system, sans-serif;
+
+  --color-forest-900: #14532D;
+  --color-forest-800: #1B4D24;
+  --color-forest-700: #22602D;
+  --color-leaf-600: #4A9E3B;
+  --color-leaf-500: #65A30D;
+  --color-gold-500: #C8A24A;
+  --color-gold-400: #D8B665;
+  --color-charcoal: #1A1F1C;
+  --color-offwhite: #F8FAF8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #1A1F1C;
+    background-color: #F8FAF8;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Native <dialog> modal scroll containment & backdrop styling */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(16, 30, 20, 0.62);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Smooth modal entry animation when supported */
+dialog[open] {
+  animation: dialog-pop 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes dialog-pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Form validation after interaction (:user-invalid + JS fallback class) */
+.ssa-input {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  min-height: 48px;
+}
+
+.ssa-input:focus-visible,
+.ssa-select:focus-visible,
+.ssa-textarea:focus-visible {
+  outline: 2px solid #1B4D24;
+  outline-offset: 2px;
+}
+
+.ssa-input:is(:user-invalid, .user-invalid-fallback),
+.ssa-select:is(:user-invalid, .user-invalid-fallback),
+.ssa-textarea:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.ssa-error-msg {
+  display: none;
+}
+
+.ssa-field:has(:is(:user-invalid, .user-invalid-fallback)) .ssa-error-msg {
+  display: flex;
+}
+
+.ssa-input:is(:user-valid, .user-valid-fallback) {
+  border-color: #4A9E3B;
+}
+
+/* Custom range slider styling for EMI Calculator */
+input[type="range"].ssa-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+input[type="range"].ssa-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #1B4D24;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(27, 77, 36, 0.35);
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+input[type="range"].ssa-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #4A9E3B;
+}
+
+input[type="range"].ssa-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #1B4D24;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(27, 77, 36, 0.35);
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+input[type="range"].ssa-range:focus-visible {
+  outline: 2px solid #C8A24A;
+  outline-offset: 4px;
+}
+
+/* Visually hidden utility for screen readers */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
