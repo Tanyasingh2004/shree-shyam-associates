@@ -47,17 +47,17 @@ export default function PropertyCard({ property, onViewDetails, onDownloadBrochu
           {property.subType}
         </span>
 
-        {/* Starting Price Tag */}
-        <div className="absolute bottom-3 left-3.5 right-3.5 flex items-end justify-between text-white">
+        {/* Constructed By Tag (No Property Cost Shown) */}
+        <div className="absolute bottom-3 left-3.5 right-3.5 flex items-end justify-between gap-2 text-white">
           <div>
-            <span className="block text-[10px] font-medium tracking-wider text-white/80 uppercase">
-              Starting Price
+            <span className="block text-[10px] font-medium tracking-wider text-[#C8A24A] uppercase">
+              Constructed By
             </span>
-            <span className="font-serif text-xl font-bold tracking-tight text-white">
-              {property.priceDisplay}
+            <span className="font-serif text-sm font-bold tracking-tight text-white sm:text-base">
+              Shree Shyam Associates
             </span>
           </div>
-          <span className="rounded-lg bg-black/45 px-2.5 py-1 text-xs font-medium text-white/95 backdrop-blur-sm">
+          <span className="shrink-0 rounded-lg bg-black/50 px-2.5 py-1 text-xs font-medium text-white/95 backdrop-blur-sm">
             {property.area}
           </span>
         </div>

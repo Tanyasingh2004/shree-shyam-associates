@@ -102,11 +102,11 @@ export default function PropertyDetailModal({
               </div>
 
               <div className="rounded-xl bg-white/15 px-4 py-2 text-right backdrop-blur-md ring-1 ring-white/25">
-                <span className="block text-[11px] font-medium tracking-wider text-white/80 uppercase">
-                  Starting From
+                <span className="block text-[11px] font-medium tracking-wider text-[#C8A24A] uppercase">
+                  Constructed By
                 </span>
-                <span className="font-serif text-2xl font-bold text-white">
-                  {property.priceDisplay}
+                <span className="font-serif text-base font-bold text-white sm:text-lg">
+                  Shree Shyam Associates
                 </span>
               </div>
             </div>

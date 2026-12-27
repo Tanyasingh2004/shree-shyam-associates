@@ -56,7 +56,7 @@ export default function WelcomeOfferModal({ open, onClose, onClaimOffer }) {
           <div className="flex max-h-[76dvh] items-center justify-center overflow-hidden bg-[#0E2412]">
             <img
               src={offerPoster}
-              alt="Shree Shyam Kunj Premium Residential Plots — Special Offer ₹30,000 per Sq. Yd. Book your plot and get a free iPhone 18"
+              alt="Shree Shyam Kunj Premium Residential Plots — Book your plot with Shree Shyam Associates"
               width="850"
               height="1060"
               className="max-h-[76dvh] w-full object-contain"

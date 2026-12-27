@@ -185,9 +185,9 @@ export default function EmiCalculator({ onBookConsultation }) {
             <div className="flex flex-wrap items-center gap-2 pt-1">
               <span className="text-xs font-semibold text-[#1A1F1C]/65">Quick Presets:</span>
               {[
-                { label: '2BHK (₹60L)', amount: 6000000 },
-                { label: '3BHK (₹1.15Cr)', amount: 11500000 },
-                { label: 'Villa (₹2.5Cr)', amount: 25000000 },
+                { label: '2BHK Floor (₹60L)', amount: 6000000 },
+                { label: '3BHK Property (₹1.15Cr)', amount: 11500000 },
+                { label: 'Plot + Construction (₹2.5Cr)', amount: 25000000 },
               ].map((preset) => (
                 <button
                   key={preset.label}

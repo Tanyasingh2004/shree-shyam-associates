@@ -29,9 +29,9 @@ export default function FooterContact({ preferredInterest, onVisitSubmitted }) {
       ...prev,
       propertyType: preferredInterest.category === 'Plots'
         ? 'Residential Plot'
-        : preferredInterest.category === 'Villas'
-          ? 'Luxury Villa'
-          : '3BHK / 2BHK Apartment',
+        : preferredInterest.category === 'Properties'
+          ? 'Built-Up Property'
+          : '3BHK / 2BHK Residence',
       message: `I would like to schedule a site visit for ${preferredInterest.title} (${preferredInterest.location}).`,
     }));
     setSubmitted(false);
@@ -172,8 +172,8 @@ export default function FooterContact({ preferredInterest, onVisitSubmitted }) {
                   onChange={(e) => setFormData({ ...formData, propertyType: e.target.value })}
                   className="ssa-select min-h-[48px] w-full cursor-pointer rounded-xl border border-emerald-950/20 bg-[#F8FAF8] px-3.5 py-2.5 text-base font-medium text-[#1A1F1C]"
                 >
-                  <option value="3BHK / 2BHK Apartment">3BHK / 2BHK Apartment</option>
-                  <option value="Luxury Villa">Luxury Villa</option>
+                  <option value="3BHK / 2BHK Apartment">3BHK / 2BHK Residence</option>
+                  <option value="Built-Up Property">Built-Up Property</option>
                   <option value="Residential Plot">Residential Plot</option>
                   <option value="Commercial / SCO Plot">Commercial / SCO Plot</option>
                 </select>
@@ -190,7 +190,7 @@ export default function FooterContact({ preferredInterest, onVisitSubmitted }) {
                   rows={3}
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  placeholder="Share your preferred sector, budget, or convenient weekend timing..."
+                  placeholder="Share your preferred sector, plot/property size, or convenient weekend timing..."
                   className="ssa-textarea w-full rounded-xl border border-emerald-950/20 bg-[#F8FAF8] px-3.5 py-2.5 text-base text-[#1A1F1C]"
                 />
               </div>

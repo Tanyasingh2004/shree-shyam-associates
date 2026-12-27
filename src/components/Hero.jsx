@@ -1,9 +1,9 @@
-import { Search, MapPin, Building2, IndianRupee, ShieldCheck } from 'lucide-react';
+import { Search, MapPin, Building2, CheckCircle2, ShieldCheck } from 'lucide-react';
 import {
   HERO_IMAGE_URL,
   LOCATIONS,
   PROPERTY_TYPES,
-  BUDGET_RANGES,
+  STATUS_FILTERS,
 } from '../data/properties';
 
 export default function Hero({
@@ -37,7 +37,7 @@ export default function Hero({
         <div className="relative mx-auto flex max-w-7xl flex-col items-center px-4 pb-28 pt-16 text-center sm:px-6 sm:pb-36 sm:pt-24 lg:px-8 lg:pt-28">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#C8A24A]/50 bg-[#14532D]/70 px-4 py-1.5 text-xs font-semibold tracking-wider text-white/95 backdrop-blur-sm sm:text-sm">
             <ShieldCheck className="h-4 w-4 text-[#C8A24A]" aria-hidden="true" />
-            <span>RERA Verified Advisory · Luxury Residences, Villas &amp; Plots</span>
+            <span>RERA Verified · Properties, Residences &amp; Plots</span>
           </div>
 
           <h1 className="max-w-4xl font-serif text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -47,8 +47,8 @@ export default function Hero({
             We sell comfort, lifestyle, and possibility.
           </p>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-white/80 sm:text-base">
-            Curated, legally vetted villas, residences, and freehold plots in Gaur Yamuna City,
-            Yamuna Expressway, Greater Noida—guided with 15+ years of family-first trust.
+            Curated, legally vetted properties, residences, and plots in Gaur Yamuna City,
+            Yamuna Expressway, Greater Noida—constructed by Shree Shyam Associates.
           </p>
         </div>
       </div>
@@ -110,25 +110,25 @@ export default function Hero({
                 </select>
               </div>
 
-              {/* Budget Range */}
+              {/* Possession Status */}
               <div className="lg:col-span-3">
                 <label
-                  htmlFor="search-budget"
+                  htmlFor="search-status"
                   className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold tracking-wide text-[#1A1F1C]/75 uppercase"
                 >
-                  <IndianRupee className="h-3.5 w-3.5 text-[#4A9E3B]" aria-hidden="true" />
-                  Budget Range
+                  <CheckCircle2 className="h-3.5 w-3.5 text-[#4A9E3B]" aria-hidden="true" />
+                  Possession Status
                 </label>
                 <select
-                  id="search-budget"
-                  name="budget"
-                  value={searchFilters.budget}
-                  onChange={(e) => onFilterChange('budget', e.target.value)}
+                  id="search-status"
+                  name="status"
+                  value={searchFilters.status}
+                  onChange={(e) => onFilterChange('status', e.target.value)}
                   className="ssa-select min-h-[48px] w-full cursor-pointer rounded-xl border border-emerald-950/15 bg-[#F8FAF8] px-3.5 py-2.5 text-sm font-medium text-[#1A1F1C] transition-colors hover:border-[#4A9E3B]"
                 >
-                  {BUDGET_RANGES.map((b) => (
-                    <option key={b.value} value={b.value}>
-                      {b.label}
+                  {STATUS_FILTERS.map((st) => (
+                    <option key={st} value={st}>
+                      {st}
                     </option>
                   ))}
                 </select>

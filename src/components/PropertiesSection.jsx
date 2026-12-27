@@ -1,7 +1,7 @@
 import { RotateCcw, Building2, Sparkles } from 'lucide-react';
 import PropertyCard from './PropertyCard';
 
-const CATEGORY_TABS = ['All', 'Villas', 'Residential', 'Plots'];
+const CATEGORY_TABS = ['All', 'Properties', 'Residential', 'Plots'];
 
 export default function PropertiesSection({
   properties,
@@ -28,8 +28,8 @@ export default function PropertiesSection({
               Shree Shyam Kunj &amp; Featured Properties
             </h2>
             <p className="mt-2 max-w-2xl text-base text-[#1A1F1C]/75">
-              Verified luxury villas, independent floors, and park-facing plots in Gaur Yamuna
-              City, Yamuna Expressway, Greater Noida.
+              Constructed by Shree Shyam Associates—verified properties, independent floors, and
+              park-facing plots in Gaur Yamuna City, Yamuna Expressway, Greater Noida.
             </p>
           </div>
 
@@ -79,14 +79,9 @@ export default function PropertiesSection({
                   Type: {searchFilters.type}
                 </span>
               )}
-              {searchFilters.budget !== 'all' && (
+              {searchFilters.status !== 'All Status' && (
                 <span className="rounded-full bg-white px-2.5 py-0.5 text-xs font-medium ring-1 ring-[#1B4D24]/15">
-                  Budget:{' '}
-                  {searchFilters.budget === 'under-1cr'
-                    ? 'Under ₹ 1 Cr'
-                    : searchFilters.budget === '1cr-2cr'
-                      ? '₹ 1 Cr – ₹ 2 Cr'
-                      : 'Above ₹ 2 Cr'}
+                  Status: {searchFilters.status}
                 </span>
               )}
             </div>

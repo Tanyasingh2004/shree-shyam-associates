@@ -21,7 +21,7 @@ const STATS = [
     target: 25,
     suffix: '+',
     label: 'Completed Projects',
-    sub: 'Apartments, Villas & Plots',
+    sub: 'Properties, Residences & Plots',
   },
   {
     icon: ShieldCheck,

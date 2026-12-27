@@ -11,15 +11,13 @@ export const HERO_IMAGE_URL =
 
 export const PROPERTIES = [
   {
-    id: 'shree-shyam-kunj-villa',
+    id: 'shree-shyam-kunj-property',
     title: 'Shree Shyam Kunj',
-    category: 'Villas',
-    subType: '4BHK Triplex Villa',
+    category: 'Properties',
+    subType: '4BHK Triplex Property',
+    constructedBy: 'Constructed by Shree Shyam Associates',
     location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
     cityKey: '2nd Park View, GYC',
-    priceDisplay: '₹ 2.65 Cr',
-    priceLakhs: 265,
-    budgetBucket: 'above-2cr',
     area: '2,850 Sq. Ft.',
     status: 'Ready to Move',
     reraId: 'UPRERAPRJ16482/GYC/2025',
@@ -30,7 +28,7 @@ export const PROPERTIES = [
     parking: '2 Covered Bays',
     image: gyc1,
     description:
-      'Flagship contemporary triplex villa in Gaur Yamuna City featuring warm teakwood soffits, full-height glass balconies, custom bronze leaf gates, and a sunlit terrace lounge.',
+      'Flagship contemporary triplex property constructed by Shree Shyam Associates in Gaur Yamuna City, featuring warm teakwood soffits, full-height glass balconies, custom bronze leaf gates, and a sunlit terrace lounge.',
     floorPlan: {
       dimensions: '30 ft × 60 ft (Triplex)',
       rooms: [
@@ -43,11 +41,11 @@ export const PROPERTIES = [
       ],
     },
     amenities: [
+      'Constructed by Shree Shyam Associates',
       'Gated Gaur Yamuna City Township',
       '24×7 Three-Tier Boom Barrier Security',
       'Access to 15-Acre Central Lake Park',
       'Clubhouse, Gym & Swimming Pool',
-      'Wide Paved Internal Roads & Streetlights',
       '100% Power Backup & Rainwater Harvesting',
     ],
     connectivity: [
@@ -60,13 +58,11 @@ export const PROPERTIES = [
   {
     id: 'shree-shyam-kunj-twin-royal',
     title: 'Shree Shyam Kunj Twin Royal',
-    category: 'Villas',
-    subType: '5BHK Luxury Twin Villa',
+    category: 'Properties',
+    subType: '5BHK Luxury Twin Property',
+    constructedBy: 'Constructed by Shree Shyam Associates',
     location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
     cityKey: '1st Park View, GYC',
-    priceDisplay: '₹ 3.40 Cr',
-    priceLakhs: 340,
-    budgetBucket: 'above-2cr',
     area: '3,600 Sq. Ft.',
     status: 'Ready to Move',
     reraId: 'UPRERAPRJ18290/GYC/2025',
@@ -77,7 +73,7 @@ export const PROPERTIES = [
     parking: '3 Private Bays',
     image: gyc2,
     description:
-      'Grand twin-facade architectural residence in Gaur Yamuna City with stone-clad pillars, champagne-gold geometric entry gates, manicured hedge frontage, and expansive glass balconies.',
+      'Grand twin-facade architectural property constructed by Shree Shyam Associates in Gaur Yamuna City with stone-clad pillars, champagne-gold geometric entry gates, manicured hedge frontage, and expansive glass balconies.',
     floorPlan: {
       dimensions: '40 ft × 60 ft (Twin Plot)',
       rooms: [
@@ -89,11 +85,11 @@ export const PROPERTIES = [
       ],
     },
     amenities: [
+      'Constructed by Shree Shyam Associates',
       'Private Multi-Car Driveway',
       'Designer Gold-Accent Security Gates',
       'Dedicated Servant & Utility Quarter',
       'Township Temple, School & Retail Plaza',
-      'Jogging Track & Lush Avenue Greens',
       'Pre-Approved Home Loan Facility',
     ],
     connectivity: [
@@ -108,11 +104,9 @@ export const PROPERTIES = [
     title: 'Shree Shyam Kunj Residency',
     category: 'Residential',
     subType: '3BHK Independent Floor',
+    constructedBy: 'Constructed by Shree Shyam Associates',
     location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
     cityKey: '2nd Park View, GYC',
-    priceDisplay: '₹ 1.35 Cr',
-    priceLakhs: 135,
-    budgetBucket: '1cr-2cr',
     area: '1,920 Sq. Ft.',
     status: 'New Launch',
     reraId: 'UPRERAPRJ21405/GYC/2026',
@@ -123,7 +117,7 @@ export const PROPERTIES = [
     parking: '1 Covered Bay',
     image: gyc3,
     description:
-      'Sleek ivory-and-walnut independent residential floors inside Gaur Yamuna City offering frameless glass balconies, recessed LED wood ceilings, and tranquil low-density living.',
+      'Sleek ivory-and-walnut independent residential property constructed by Shree Shyam Associates inside Gaur Yamuna City offering frameless glass balconies, recessed LED wood ceilings, and tranquil low-density living.',
     floorPlan: {
       dimensions: '27 ft × 50 ft (Per Floor)',
       rooms: [
@@ -135,11 +129,11 @@ export const PROPERTIES = [
       ],
     },
     amenities: [
+      'Constructed by Shree Shyam Associates',
       'Low-Density Independent Floor Living',
       'Wrought-Iron & Teak Designer Gate',
       'Piped PNG & Dual Water Supply',
       'CCTV Perimeter & Intercom Access',
-      'Walking Distance to Township Commercial Hub',
       'Solar Common Area Lighting',
     ],
     connectivity: [
@@ -152,13 +146,11 @@ export const PROPERTIES = [
   {
     id: 'shree-shyam-kunj-heritage',
     title: 'Shree Shyam Kunj Heritage',
-    category: 'Villas',
-    subType: '4BHK Neoclassical Villa',
+    category: 'Properties',
+    subType: '4BHK Neoclassical Property',
+    constructedBy: 'Constructed by Shree Shyam Associates',
     location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
     cityKey: '3rd Park View, GYC',
-    priceDisplay: '₹ 2.95 Cr',
-    priceLakhs: 295,
-    budgetBucket: 'above-2cr',
     area: '3,200 Sq. Ft.',
     status: 'Ready to Move',
     reraId: 'UPRERAPRJ19744/GYC/2025',
@@ -169,7 +161,7 @@ export const PROPERTIES = [
     parking: '2 Covered Bays',
     image: gyc4,
     description:
-      'Timeless white neoclassical villa in Gaur Yamuna City distinguished by double-height arched foyer windows, fluted columns, and an expansive curved balcony overlooking the township greens.',
+      'Timeless white neoclassical property constructed by Shree Shyam Associates in Gaur Yamuna City, distinguished by double-height arched foyer windows, fluted columns, and an expansive curved balcony overlooking township greens.',
     floorPlan: {
       dimensions: '33 ft × 60 ft (Triplex)',
       rooms: [
@@ -181,10 +173,10 @@ export const PROPERTIES = [
       ],
     },
     amenities: [
+      'Constructed by Shree Shyam Associates',
       'Neoclassical Cornice & Pillar Facade',
       'Private Front Lawn & Dual Entry Gate',
       '24×7 Township Security & Patrol',
-      'Near Gaur Yamuna City High-Rise Club',
       'Underground Electrical & Fiber Cabling',
       'Clear Freehold Registry & Mutation',
     ],
@@ -200,11 +192,9 @@ export const PROPERTIES = [
     title: 'Shree Shyam Kunj Park View',
     category: 'Residential',
     subType: '3BHK Park-Facing Residence',
+    constructedBy: 'Constructed by Shree Shyam Associates',
     location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
     cityKey: '1st Park View, GYC',
-    priceDisplay: '₹ 1.55 Cr',
-    priceLakhs: 155,
-    budgetBucket: '1cr-2cr',
     area: '2,100 Sq. Ft.',
     status: 'Ready to Move',
     reraId: 'UPRERAPRJ17311/GYC/2024',
@@ -215,7 +205,7 @@ export const PROPERTIES = [
     parking: '2 Covered Bays',
     image: gyc5,
     description:
-      'Directly facing a manicured central park in Gaur Yamuna City, this sunlit residence combines arched panoramic windows, wrought-iron wrap-around balconies, and serene green views.',
+      'Directly facing a manicured central park in Gaur Yamuna City, this sunlit residence constructed by Shree Shyam Associates combines arched panoramic windows, wrought-iron wrap-around balconies, and serene green views.',
     floorPlan: {
       dimensions: '30 ft × 54 ft (Park Facing)',
       rooms: [
@@ -226,10 +216,10 @@ export const PROPERTIES = [
       ],
     },
     amenities: [
+      'Constructed by Shree Shyam Associates',
       'Unobstructed Central Park Frontage',
       'Flower-Lined Walking Path at Doorstep',
       'Vastu-Aligned East Facing Entry',
-      'Ample Natural Cross-Ventilation',
       'Ready Neighbourhood with Families Living',
       'Bank Loan Approved (SBI / HDFC / ICICI)',
     ],
@@ -244,12 +234,10 @@ export const PROPERTIES = [
     id: 'shree-shyam-kunj-greens',
     title: 'Shree Shyam Kunj Greens',
     category: 'Plots',
-    subType: 'Freehold Villa & Plot Row',
+    subType: 'Freehold Residential Plot',
+    constructedBy: 'Developed by Shree Shyam Associates',
     location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
     cityKey: '2nd Park View, GYC',
-    priceDisplay: '₹ 92 Lakhs',
-    priceLakhs: 92,
-    budgetBucket: 'under-1cr',
     area: '150 Sq. Yd.',
     status: 'New Launch',
     reraId: 'UPRERAPRJ22089/GYC/2026',
@@ -257,10 +245,10 @@ export const PROPERTIES = [
     facing: 'Park Facing · Green Belt',
     beds: null,
     baths: null,
-    parking: 'Custom Villa Driveway',
+    parking: 'Private Plot Driveway',
     image: gyc6,
     description:
-      'Park-facing freehold residential plots and bespoke build-to-suit villa options in Gaur Yamuna City, surrounded by established luxury villas and lush landscaped greens.',
+      'Park-facing freehold residential plots and build-to-suit property options in Gaur Yamuna City, constructed and developed by Shree Shyam Associates amidst established luxury properties and landscaped greens.',
     floorPlan: {
       dimensions: '25 ft Frontage × 54 ft Depth',
       rooms: [
@@ -271,11 +259,11 @@ export const PROPERTIES = [
       ],
     },
     amenities: [
+      'Developed & Constructed by Shree Shyam Associates',
       'Direct Park-Facing Plot Inventory',
-      'Surrounded by Occupied Luxury Villas',
+      'Surrounded by Occupied Luxury Properties',
       'Underground Water, Sewer & Power Lines',
       '24×7 Gated Township Security',
-      'Custom Villa Architectural Support Included',
       'High Appreciation Near Jewar Airport',
     ],
     connectivity: [
@@ -288,13 +276,11 @@ export const PROPERTIES = [
   {
     id: 'shree-shyam-kunj-park-arcade',
     title: 'Shree Shyam Kunj Estate',
-    category: 'Villas',
-    subType: '4BHK 3rd Park View Villa',
+    category: 'Properties',
+    subType: '4BHK 3rd Park View Property',
+    constructedBy: 'Constructed by Shree Shyam Associates',
     location: '3rd Park View, Gaur Yamuna City, Yamuna Expressway, Greater Noida',
     cityKey: '3rd Park View, GYC',
-    priceDisplay: '₹ 2.45 Cr',
-    priceLakhs: 245,
-    budgetBucket: 'above-2cr',
     area: '2,700 Sq. Ft.',
     status: 'Under Construction',
     reraId: 'UPRERAPRJ23114/GYC/2026',
@@ -305,7 +291,7 @@ export const PROPERTIES = [
     parking: '2 Covered Bays',
     image: gyc7,
     description:
-      'Modern charcoal-and-walnut louver villa located in 3rd Park View, Gaur Yamuna City, offering multi-level glass balconies, stainless designer gates, and a private rooftop terrace.',
+      'Modern charcoal-and-walnut louver property constructed by Shree Shyam Associates in 3rd Park View, Gaur Yamuna City, offering multi-level glass balconies, stainless designer gates, and a private rooftop terrace.',
     floorPlan: {
       dimensions: '28 ft × 58 ft (Triplex)',
       rooms: [
@@ -316,11 +302,11 @@ export const PROPERTIES = [
       ],
     },
     amenities: [
+      'Constructed by Shree Shyam Associates',
       'Located in Prime 3rd Park View, GYC',
       'Wood-Clad Exterior & Toughened Glass',
       'Stainless Steel Designer Main Gate',
       'Gated Park & Clubhouse Access',
-      'Construction-Linked Payment Plan',
       'UP-RERA Verified Project Documentation',
     ],
     connectivity: [
@@ -341,11 +327,11 @@ export const LOCATIONS = [
   'Yamuna Expressway',
 ];
 
-export const PROPERTY_TYPES = ['All Types', 'Villas', 'Residential', 'Plots', 'Commercial'];
+export const PROPERTY_TYPES = ['All Types', 'Properties', 'Residential', 'Plots', 'Commercial'];
 
-export const BUDGET_RANGES = [
-  { label: 'Any Budget', value: 'all' },
-  { label: 'Under ₹ 1 Cr', value: 'under-1cr' },
-  { label: '₹ 1 Cr – ₹ 2 Cr', value: '1cr-2cr' },
-  { label: 'Above ₹ 2 Cr', value: 'above-2cr' },
+export const STATUS_FILTERS = [
+  'All Status',
+  'Ready to Move',
+  'New Launch',
+  'Under Construction',
 ];

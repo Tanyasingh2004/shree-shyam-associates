@@ -16,7 +16,7 @@ import Toast from './components/Toast';
 const DEFAULT_FILTERS = {
   location: 'All Locations',
   type: 'All Types',
-  budget: 'all',
+  status: 'All Status',
 };
 
 export default function App() {
@@ -86,22 +86,22 @@ export default function App() {
 
       const matchesType = !effectiveType || item.category === effectiveType;
 
-      const matchesBudget =
-        searchFilters.budget === 'all' || item.budgetBucket === searchFilters.budget;
+      const matchesStatus =
+        searchFilters.status === 'All Status' || item.status === searchFilters.status;
 
-      return matchesLocation && matchesType && matchesBudget;
+      return matchesLocation && matchesType && matchesStatus;
     });
   }, [searchFilters, activeCategory]);
 
   const hasActiveSearch =
     searchFilters.location !== 'All Locations' ||
     searchFilters.type !== 'All Types' ||
-    searchFilters.budget !== 'all';
+    searchFilters.status !== 'All Status';
 
   const handleBrochureSuccess = ({ name, whatsapp, propertyTitle }) => {
     setToast({
       title: `Brochure Unlocked for ${name}!`,
-      description: `The ${propertyTitle} floor plan & price sheet is ready and also dispatched to ${whatsapp}.`,
+      description: `The ${propertyTitle} floor plan & project brochure is ready and also dispatched to ${whatsapp}.`,
     });
   };
 
@@ -165,7 +165,7 @@ export default function App() {
         onClose={() => setShowWelcomeOffer(false)}
         onClaimOffer={() =>
           scrollToSiteVisit({
-            title: 'Shree Shyam Kunj Residential Plot (₹30,000 / Sq. Yd. Offer)',
+            title: 'Shree Shyam Kunj Residential Plot',
             location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
             category: 'Plots',
           })
