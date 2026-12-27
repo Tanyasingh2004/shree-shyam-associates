@@ -9,6 +9,7 @@ import WhyUsAndTestimonials from './components/WhyUsAndTestimonials';
 import FooterContact from './components/FooterContact';
 import PropertyDetailModal from './components/PropertyDetailModal';
 import BrochureModal from './components/BrochureModal';
+import WelcomeOfferModal from './components/WelcomeOfferModal';
 import WhatsAppFab from './components/WhatsAppFab';
 import Toast from './components/Toast';
 
@@ -23,6 +24,7 @@ export default function App() {
   const [activeCategory, setActiveCategory] = useState('All');
   const [selectedProperty, setSelectedProperty] = useState(null);
   const [brochureProperty, setBrochureProperty] = useState(null);
+  const [showWelcomeOffer, setShowWelcomeOffer] = useState(true);
   const [preferredInterest, setPreferredInterest] = useState(null);
   const [toast, setToast] = useState(null);
 
@@ -156,6 +158,18 @@ export default function App() {
         property={brochureProperty}
         onClose={() => setBrochureProperty(null)}
         onSuccess={handleBrochureSuccess}
+      />
+
+      <WelcomeOfferModal
+        open={showWelcomeOffer}
+        onClose={() => setShowWelcomeOffer(false)}
+        onClaimOffer={() =>
+          scrollToSiteVisit({
+            title: 'Shree Shyam Kunj Residential Plot (₹30,000 / Sq. Yd. Offer)',
+            location: 'Gaur Yamuna City, Yamuna Expressway, Greater Noida',
+            category: 'Plots',
+          })
+        }
       />
 
       <WhatsAppFab />

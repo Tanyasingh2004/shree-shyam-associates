@@ -325,7 +325,7 @@ export default function FooterContact({ preferredInterest, onVisitSubmitted }) {
         {/* Bottom Copyright Strip */}
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/70 sm:flex-row">
           <p>
-            &copy; {new Date().getFullYear()} Shree Shyam Associates. All rights reserved.
+            &copy; {new Date().getFullYear()} Tech &amp; Trend. All rights reserved.
           </p>
           <p>RERA Registered Real Estate Advisory · Yamuna Expressway, Greater Noida</p>
         </div>
